@@ -1,0 +1,4 @@
+Welcome to the python-code wiki!
+print("hello abhi")
+
+
